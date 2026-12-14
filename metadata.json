@@ -1,0 +1,6 @@
+{
+  "name": "VidyaPulse",
+  "description": "Mobile-first EdTech and online coaching platform with Student, Teacher, and Admin portals, live WebRTC/YouTube classrooms, doubt chat, polls, and persistent course management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">VidyaPulse</string>
+    <string name="portal_student">Student</string>
+    <string name="portal_teacher">Teacher</string>
+    <string name="portal_admin">Admin</string>
+    <string name="live_now">LIVE NOW</string>
+    <string name="join_live_class">JOIN LIVE CLASS</string>
+    <string name="buy_now_enroll">BUY NOW / ENROLL</string>
+    <string name="open_classroom">OPEN CLASSROOM</string>
+    <string name="error_invalid_admin_credentials">Invalid username or password. Please check Admin credentials.</string>
+    <string name="error_invalid_teacher_credentials">Invalid Teacher ID or Password, or account is deactivated.</string>
+</resources>
